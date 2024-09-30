@@ -31,9 +31,13 @@ cus idk how put file here
 images for non beleivers
 
 ![Screenshot 2024-09-30 005142](http
+
 ![Screenshot 2024-09-30 005837](https://github.com/user-attachments/assets/e393b4c6-3da4-4265-9c9d-e4073b67d5d1)
 
 ![Screenshot 2024-09-30 005154](https://github.com/user
+
 ![Screenshot 2024-09-30 005207](https://github.com/user-attachments/assets/ec608cd4-678c-40ec-b977-cad09a987d96)
+
 -attachments/assets/ca6a323b-c048-4ef2-a05f-243a271a4daa)
+
 s://github.com/user-attachments/assets/2e62612c-1057-4a49-8724-1af915e92b81)
