@@ -1,6 +1,6 @@
 this is for a LLM i made "on my own" totaly without a gpt of a chat
 basicaly it uses llama it has saving conversations free
-and il list pros and cons
+and il list pros and cons. NEW UPDATE it uses llama3.1 and is smarter problem being it cant speak much but its free so what do i care (yes i had to make theat update myself :( sadly)
 
 cons
 
@@ -8,7 +8,7 @@ slow
 
 eats ram
 
-not very smart
+not as smart as gpt
 
 boring theme
 
@@ -36,8 +36,6 @@ images for non beleivers
 
 ![Screenshot 2024-09-30 005154](https://github.com/user
 
-![Screenshot 2024-09-30 005207](https://github.com/user-attachments/assets/ec608cd4-678c-40ec-b977-cad09a987d96)
+![Screenshot 2024-09-30 005207](https://github.com/user-attachments/assets/ec608cd4-678c-40ec-b977-cad09a987d96)-attachments/assets/ca6a323b-c048-4ef2-a05f-243a271a4daa)s://
 
--attachments/assets/ca6a323b-c048-4ef2-a05f-243a271a4daa)
-
-s://github.com/user-attachments/assets/2e62612c-1057-4a49-8724-1af915e92b81)
+github.com/user-attachments/assets/2e62612c-1057-4a49-8724-1af915e92b81)
