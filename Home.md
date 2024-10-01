@@ -1,6 +1,6 @@
 this is for a LLM i made "on my own" totaly without a gpt of a chat
 basicaly it uses llama it has saving conversations free
-and il list pros and cons. NEW UPDATE it uses llama3.1 and is smarter problem being it cant speak much but its free so what do i care (yes i had to make theat update myself :( sadly)
+and il list pros and cons. NEW UPDATE it uses llama3.1 and is smarter problem being it cant speak much but its free so what do i care oh yeah also it has memory now and learns based on YOU and what you ask it (yes i had to make theat update myself :( sadly)
 
 cons
 
@@ -21,6 +21,7 @@ free
 easy to set up
 
 almost no work
+memory (like chatgpt but you can edit it)
 
 did i mention free!
 
