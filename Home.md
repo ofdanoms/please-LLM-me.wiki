@@ -20,8 +20,7 @@ free
 
 easy to set up
 
-almost no work
-memory (like chatgpt but you can edit it)
+almost no work needed
 
 did i mention free!
 
